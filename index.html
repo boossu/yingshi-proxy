@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><title>yingshi-proxy</title>
+<script>
+const O='https://mysite20261222.sitearchehost.online';
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>document.body.textContent='加速页已装，打开影视.php走缓存');
+location.search.includes('go')&&(location.href=O+decodeURIComponent(location.search.slice(4)));
+</script>加速页
